@@ -12,4 +12,4 @@ import com.example.tataletak.TataletakBoxColumnRow
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
-
+        super.onCreate(savedInstanceState)
