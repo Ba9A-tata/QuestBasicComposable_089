@@ -11,3 +11,5 @@ import com.example.tataletak.ui.theme.TataLetakTheme
 import com.example.tataletak.TataletakBoxColumnRow
 
 class MainActivity : ComponentActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+
