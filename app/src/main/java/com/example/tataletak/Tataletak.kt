@@ -118,5 +118,8 @@ fun TataletakBoxColumnRow(modifier: Modifier = Modifier) {
         ) {
 
         }
+        Spacer(modifier = Modifier.height(height = 10.dp))
+        Column {
+
 
 
