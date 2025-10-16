@@ -16,5 +16,16 @@ class MainActivity : ComponentActivity() {
 
         setContent {
             TataLetakTheme {
+                Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
+                    TataletakBoxColumnRow(
+                        modifier = Modifier.padding(innerPadding)
+                    )
+                }
+            }
+        }
+    }
+}
+
+
 
 
