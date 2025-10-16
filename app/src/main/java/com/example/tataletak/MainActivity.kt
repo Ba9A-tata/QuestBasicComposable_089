@@ -9,3 +9,5 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.ui.Modifier
 import com.example.tataletak.ui.theme.TataLetakTheme
 import com.example.tataletak.TataletakBoxColumnRow
+
+class MainActivity : ComponentActivity() {
